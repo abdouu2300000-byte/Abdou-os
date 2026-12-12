@@ -52,7 +52,7 @@ fi
 
 # Core live system + automatic hardware drivers + 1GB RAM zram
 apt-get install -y --no-install-recommends \
-  live-boot systemd-sysv network-manager firmware-linux-free \
+  live-boot sudo systemd-sysv network-manager firmware-linux-free \
   xorg xserver-xorg-video-all pulseaudio pavucontrol \
   xfce4 xfce4-whiskermenu-plugin plank lightdm \
   chromium thunar xfce4-terminal \
@@ -72,7 +72,8 @@ fi
 
 # Create default live user 'abdou' with passwordless sudo
 useradd -m -s /bin/bash -G sudo abdou || true
-echo "abdou:abdou" | chpasswd
+echo "abdou:abdou" | chpasswd 
+mkdir -p /etc/sudoers.d
 echo "abdou ALL=(ALL) NOPASSWD:ALL" > /etc/sudoers.d/abdou
 
 apt-get clean
