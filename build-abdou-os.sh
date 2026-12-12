@@ -57,7 +57,7 @@ apt-get install -y --no-install-recommends \
   xfce4 xfce4-whiskermenu-plugin plank lightdm \
   chromium thunar xfce4-terminal \
   python3 python3-gi python3-psutil gir1.2-gtk-3.0 \
-  zram-tools wine winetricks curl ca-certificates \
+  zram-tools wine  curl ca-certificates \
   gnome-mines aisleriot
 
 # Configure zram for 1GB RAM smoothness
